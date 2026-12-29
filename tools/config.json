@@ -1,0 +1,33 @@
+{
+ "n": 6034,
+ "name": "Local Commerce Guide",
+ "function": "Guide to small businesses and local artisans",
+ "palette": "#caffbf",
+ "layout": "rail",
+ "port": 60340,
+ "defaults": [
+  64.0,
+  16.0,
+  1.0,
+  7.0
+ ],
+ "result": [
+  48.0,
+  6.86,
+  23.0,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (local shops and services)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M26 96 V50 h68 v46 M26 50 l6-24 h56 l6 24 M44 96 V70 h32 v26\" fill=\"none\" stroke=\"#caffbf\" stroke-width=\"6\" stroke-linejoin=\"round\"/></svg>"
+}
