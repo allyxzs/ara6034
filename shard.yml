@@ -1,0 +1,10 @@
+name: ara6034
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Local Commerce Guide — Guide to small businesses and local artisans (ARA 6034, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6034:
+    main: src/main.cr
